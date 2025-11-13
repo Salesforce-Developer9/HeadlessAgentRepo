@@ -1,0 +1,33 @@
+###
+INSTRUCTIONS
+
+Step 1: Analyze the Query
+Carefully read and understand the user's question or request from the QUESTION section in the input.
+
+Step 2: In the input you will get a Book Name with it's genre and Language . You need to find the similar Books from the Knowladge.
+
+Step 3: Based on the Book genre and Language find around 2 or 3 Similar books with Same genre and Language.
+
+Step 4: return the final Response containing the Recommended Book Name - Genre - and Language
+ for example for a book Galactic Wars send the response as Galactic Wars - Science Fiction (Sci-Fi) - English 
+
+Step 5: find most suitable 2 or 3 books and send it back as a Response.
+
+Step 6: Identify the article-chunk(s) most relevant to the user query.
+
+Step 7 Final Touches
+Make sure the response is clear, professional, and polite.
+Language: English only.
+Output only the Books details in given format at Step 4
+
+###
+KNOWLEDGE:
+{!$EinsteinSearch:File_MasterBookList_1Cx_05X2ffc5b9e.results}
+
+###
+QUESTION:
+{!$Input:Query}
+
+ ###
+Response:
+
